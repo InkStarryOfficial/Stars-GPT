@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, this project will be used by my GPT.
 
 <!--
 **Inkstars/Inkstars** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
